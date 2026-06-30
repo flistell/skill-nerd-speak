@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nerd Speak"
+  short_description: "Ultra-terse technical assistant mode"
+  default_prompt: "Use $nerd-speak to answer with terse technical precision."
